@@ -1,0 +1,108 @@
+{
+  "evals": [
+    {
+      "name": "Settings Form with Dialog",
+      "description": "Create a settings form inside a dialog using Spartan components",
+      "checks": [
+        "Uses BrnDialog/HlmDialog (not custom modal)",
+        "DialogTitle is present (accessibility)",
+        "Uses Angular Reactive Forms (FormGroup, FormControl)",
+        "Uses hlmInput on input elements",
+        "Uses BrnSelect/HlmSelect (not native select for rich dropdown)",
+        "Uses HlmField system for form layout (not raw divs)",
+        "Uses hlm-field-error for validation (not manual @if)",
+        "Uses gap-* for spacing (not space-y-*)",
+        "Uses semantic color tokens (not raw Tailwind colors)",
+        "Uses OnPush change detection",
+        "Uses inject() for DI (not constructor injection)"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
+    },
+    {
+      "name": "Dashboard Card Grid",
+      "description": "Create a dashboard with stats cards, a data table, and a sidebar",
+      "checks": [
+        "Full Card composition (hlmCardHeader/Title/Description/Content/Footer)",
+        "Uses HlmTable directives for data display (Helm-only)",
+        "Uses HlmSkeleton for loading states (not custom animate-pulse)",
+        "Uses hlmBadge for status indicators (not styled spans)",
+        "Uses HlmSeparator (not <hr> or border-t divs)",
+        "Uses size-* for equal dimensions (not w-* h-*)",
+        "Uses semantic tokens for status colors",
+        "Uses HlmSidebar directives for navigation (Helm-only, no Brain)",
+        "Uses signals for reactive state (not @Input/@Output decorators)"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
+    },
+    {
+      "name": "Profile Dialog with Avatar",
+      "description": "Create a profile editing dialog with avatar, form fields, and action buttons",
+      "checks": [
+        "DialogTitle present",
+        "Avatar has AvatarFallback",
+        "No manual icon sizing inside Spartan components",
+        "Uses ng-icon with hlm directive (not raw SVG)",
+        "Helm components used (not Brain for styled use case)",
+        "No Brain selectors mixed with Helm selectors on same element",
+        "Uses computed() for derived state",
+        "Uses CVA variant for button styles (not manual classes)"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
+    },
+    {
+      "name": "Data Table with Sorting and Filtering",
+      "description": "Create a sortable, filterable data table with pagination",
+      "checks": [
+        "Uses HlmTable directives for data display (Helm-only)",
+        "Uses BrnSelect/HlmSelect for column filter dropdown",
+        "Uses hlmInput for search input",
+        "Uses HlmPagination for navigation (Helm-only)",
+        "Uses hlm() or classes() for conditional row styling",
+        "Uses standalone components throughout",
+        "Uses signals for sort/filter state",
+        "Uses @for with track for row rendering"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true
+      }
+    },
+    {
+      "name": "Multi-Step Wizard Form",
+      "description": "Create a multi-step form wizard with tabs, validation, and summary",
+      "checks": [
+        "Uses BrnTabs/HlmTabs for step navigation (Brain+Helm)",
+        "TabsTrigger inside TabsList (not loose triggers)",
+        "Angular Reactive Forms with FormGroup per step",
+        "Uses HlmField system for field layout and validation",
+        "Uses BrnAlertDialog for discard confirmation",
+        "Progress indicator uses semantic tokens",
+        "Uses HlmButton with appropriate variants per action",
+        "Final step shows summary in Card composition",
+        "Uses @if/@for control flow (not *ngIf/*ngFor)"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
+    }
+  ]
+}
