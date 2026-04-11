@@ -103,6 +103,78 @@
         "spartanPreset": true,
         "iconLibrary": "@ng-icons/lucide"
       }
+    },
+    {
+      "name": "Notification Center with Overlays",
+      "description": "Create a notification center with a popover panel, tooltips on action icons, hover cards on user avatars, and a sheet for notification detail",
+      "checks": [
+        "Uses BrnPopover/HlmPopover for the notification panel (not Dialog)",
+        "Uses BrnTooltip/HlmTooltip for icon action hints (not title attribute)",
+        "Uses BrnHoverCard/HlmHoverCard for user avatar preview (not Tooltip)",
+        "Uses BrnSheet/HlmSheet for notification detail view (not Dialog)",
+        "Correct overlay choice per use case (Popover=interactive, Tooltip=hint, HoverCard=preview, Sheet=side panel)",
+        "No manual z-index on overlays",
+        "Uses ng-icon with hlm directive for action icons",
+        "No manual icon sizing inside Spartan components",
+        "Uses HlmSeparator between notification groups (not <hr>)",
+        "Uses hlmBadge for unread count (not styled span)",
+        "Uses semantic tokens for read/unread state colors",
+        "Uses @for with track for notification list rendering"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
+    },
+    {
+      "name": "Data Table with Context Menu and Dropdown Actions",
+      "description": "Create a data table with row context menu, column dropdown actions, inline textarea for notes, and radio/checkbox fieldsets for bulk operations",
+      "checks": [
+        "Uses BrnContextMenu/HlmContextMenu for row right-click (CDK-based, no Brain)",
+        "Uses BrnDropdownMenu/HlmDropdownMenu for column action menus (CDK-based, no Brain)",
+        "Uses hlmTextarea for inline notes editing (not hlmInput)",
+        "Uses HlmFieldSet/HlmFieldLegend for radio/checkbox groups",
+        "Uses HlmNativeSelect for simple filter dropdowns (not BrnSelect for basic cases)",
+        "Uses BrnSelect/HlmSelect for rich dropdowns with icons/descriptions",
+        "MenuTrigger uses correct directive (brnCtxMenuTrigger, brnDropdownMenuTrigger)",
+        "Uses @switch for conditional rendering based on row status",
+        "Uses linkedSignal() or model() for two-way selection state",
+        "Uses HlmTable directives for table structure (Helm-only)",
+        "Uses standalone components throughout",
+        "Uses OnPush change detection"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
+    },
+    {
+      "name": "Theme Switcher with Brain Headless Components",
+      "description": "Create a theme customizer panel using Brain headless primitives for custom-styled controls, with CSS variable theming, dark mode toggle, and OKLCH color tokens",
+      "checks": [
+        "Uses Brain directives (not Helm) for custom-styled toggle/switch",
+        "Brain components have custom styling via host classes (not Helm wrappers)",
+        "Uses CSS custom properties in OKLCH format for theme colors",
+        "Dark mode uses .dark class toggle (not manual dark: overrides on every element)",
+        "Theme colors defined in global CSS :root / .dark blocks",
+        "Uses BrnToggle or BrnSwitch for dark mode toggle (headless)",
+        "Uses hostDirectives to compose Brain into custom components",
+        "Uses computed() for derived theme state",
+        "No raw Tailwind colors (bg-blue-500) — only semantic tokens (bg-primary)",
+        "Uses CVA variants for theme-aware button styles",
+        "Uses hlm() or classes() for conditional class application",
+        "Uses inject() for theme service DI"
+      ],
+      "context": {
+        "framework": "Angular 20+",
+        "tailwindVersion": "v4",
+        "spartanPreset": true,
+        "iconLibrary": "@ng-icons/lucide"
+      }
     }
   ]
 }
